@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="b" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154.89 169.27">
+  <defs>
+    <style>
+      .d {
+        stroke: #9a5f00;
+      }
+
+      .d, .e {
+        fill: none;
+        stroke-miterlimit: 10;
+        stroke-width: 11px;
+      }
+
+      .f {
+        fill: #ffa600;
+      }
+
+      .g {
+        fill: #9a5f00;
+      }
+
+      .e {
+        stroke: #ffa600;
+      }
+    </style>
+  </defs>
+  <g id="c" data-name="Bag">
+    <g>
+      <path class="d" d="M50,39.37c0-34.5,54.89-34.5,54.89,0"/>
+      <path class="e" d="M50,31.37c0-34.5,54.89-34.5,54.89,0"/>
+    </g>
+    <polygon class="f" points="154.89 153.27 0 153.27 11 30.37 143.89 30.37 154.89 153.27"/>
+    <polygon class="g" points="154.89 153.27 0 153.27 5 169.27 149.89 169.27 154.89 153.27"/>
+  </g>
+</svg>

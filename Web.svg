@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="b" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164.13 177.13">
+  <defs>
+    <style>
+      .d {
+        stroke: #003d99;
+      }
+
+      .d, .e, .f {
+        fill: none;
+        stroke-linejoin: round;
+      }
+
+      .d, .f {
+        stroke-width: 14px;
+      }
+
+      .g {
+        fill: #fff;
+      }
+
+      .e {
+        stroke-width: 11px;
+      }
+
+      .e, .f {
+        stroke: #1476f9;
+      }
+
+      .h {
+        fill: #003d99;
+      }
+    </style>
+  </defs>
+  <g id="c" data-name="Web">
+    <g>
+      <g>
+        <circle class="h" cx="82.06" cy="95.06" r="75.06"/>
+        <circle class="d" cx="82.06" cy="95.06" r="75.06"/>
+      </g>
+      <g>
+        <circle class="g" cx="82.06" cy="82.06" r="75.06"/>
+        <circle class="f" cx="82.06" cy="82.06" r="75.06"/>
+      </g>
+    </g>
+    <path class="e" d="M83.29,153.38c-39.49-47.55-39.83-95.09,0-142.64"/>
+    <path class="e" d="M80.84,10.74c39.83,47.55,39.49,95.09,0,142.64"/>
+    <path class="e" d="M149.36,49.17c-44.82,0-89.64,0-134.46,0"/>
+    <path class="e" d="M157.13,82.06c-50.04,0-100.09,0-150.13,0"/>
+    <path class="e" d="M148.07,114.96c-44.82,0-89.64,0-134.46,0"/>
+  </g>
+</svg>
